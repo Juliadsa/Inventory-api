@@ -34,7 +34,7 @@ RESTful API for inventory management built with .NET, designed for automation an
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/seu-usuario/inventory-api.git
+git clone https://github.com/Juliadsa/inventory-api.git
 ```
 
 2. Navigate to the project folder:
@@ -58,4 +58,4 @@ https://localhost:7269/swagger
 
 ## 🎯 Purpose
 
-This project was created to demonstrate backend development skills, focusing on APIs, validation, and automation integration.
+This project demonstrates backend development skills using .NET, focusing on API design, data validation, and automation integration in a real-world inventory management scenario.
