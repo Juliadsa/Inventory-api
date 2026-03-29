@@ -2,7 +2,7 @@
 ![Status](https://img.shields.io/badge/status-in%20progress-yellow)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-# 📦 Inventory API
+# 📦 inventory-api
 
 RESTful API for inventory management built with .NET, designed for automation and system integration.
 
@@ -21,8 +21,41 @@ RESTful API for inventory management built with .NET, designed for automation an
 - RESTful endpoints
 
 ---
+## 🔗 Endpoints
+
+- GET /api/products
+- GET /api/products/{id}
+- POST /api/products
+- PUT /api/products/{id}
+- DELETE /api/products/{id}
 
 ## 🧪 How to run
 
+1. Clone the repository:
+
+```bash
+git clone https://github.com/seu-usuario/inventory-api.git
+```
+
+2. Navigate to the project folder:
+
+```bash
+cd inventory-api
+```
+
+3. Run the application:
+
 ```bash
 dotnet run
+```
+
+4. Access Swagger in your browser:
+
+https://localhost:7269/swagger
+
+
+---
+
+## 🎯 Purpose
+
+This project was created to demonstrate backend development skills, focusing on APIs, validation, and automation integration.
